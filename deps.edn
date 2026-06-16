@@ -1,0 +1,11 @@
+{:paths ["src"]
+
+ :deps {org.clojure/clojure {:mvn/version "1.12.0"}
+        http-kit/http-kit   {:mvn/version "2.8.0"}
+        cheshire/cheshire   {:mvn/version "5.13.0"}}
+
+ :aliases
+ {;; Back-end: API HTTP/JSON  ->  clj -M:backend [porta]
+  :backend  {:main-opts ["-m" "calorias.server"]}
+  ;; Front-end: cliente CLI   ->  clj -M:frontend
+  :frontend {:main-opts ["-m" "calorias.cli"]}}}
